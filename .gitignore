@@ -1,0 +1,18 @@
+# データ（絶対に上げない）
+*.csv
+*.xlsx
+data/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS・エディタ
+.DS_Store
+.vscode/
